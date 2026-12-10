@@ -12,6 +12,11 @@ All notable changes to this package are recorded here. The format follows
   with per-reading states, and a weekly summary tested with a fake client. CI
   typechecks and runs them. Not part of the published package.
 
+### Changed
+
+- The repository moved to `YauhenBichel/rn-health-data`. The links in the
+  package metadata and the docs point there. The package name is unchanged.
+
 ## 1.0.0
 
 First public release. Breaking changes from 0.x, which was never published.

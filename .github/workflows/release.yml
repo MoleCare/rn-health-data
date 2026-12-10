@@ -9,7 +9,7 @@ name: Release
 # stored anywhere and every version carries a provenance attestation.
 #
 # One-time setup on npmjs.com (package settings -> Trusted publisher):
-#   organisation MoleCare, repository rn-health-data, workflow release.yml,
+#   owner YauhenBichel, repository rn-health-data, workflow release.yml,
 #   environment npm.
 # Trusted publishing needs a public repository and GitHub-hosted runners.
 

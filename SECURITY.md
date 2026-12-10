@@ -5,7 +5,7 @@
 **Please do not open a public GitHub issue for security problems.**
 
 Email **info@molecare.co.uk**, or open a private
-[security advisory](https://github.com/MoleCare/rn-health-data/security/advisories/new)
+[security advisory](https://github.com/YauhenBichel/rn-health-data/security/advisories/new)
 on this repository, with:
 
 - what the issue is and where in the code it lives

@@ -41,7 +41,7 @@ the code.
 ## Getting set up
 
 ```bash
-git clone https://github.com/MoleCare/rn-health-data.git
+git clone https://github.com/YauhenBichel/rn-health-data.git
 cd rn-health-data
 npm ci
 ```
